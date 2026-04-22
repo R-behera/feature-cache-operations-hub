@@ -1,0 +1,70 @@
+{
+  "slug": "feature-cache-operations-hub",
+  "title": "Feature Cache Operations Hub",
+  "industry": "ml platform engineering",
+  "problem": "Realtime ML systems need a control room for cache health, feature freshness, and failover readiness.",
+  "audience": "ml platform engineering",
+  "upstream": "microsoft/garnet",
+  "upstream_url": "https://github.com/microsoft/garnet",
+  "upstream_description": "Garnet is a remote cache-store from Microsoft Research that offers strong performance (throughput and latency), scalability, storage, recovery, cluster sharding, key migration, and replication features. Garnet can work with existing Redis clients.",
+  "upstream_stars": 11802,
+  "upstream_updated_at": "2026-04-22T19:52:19Z",
+  "theme": {
+    "bg": "#0c0812",
+    "surface": "#171022",
+    "ink": "#f5f0ff",
+    "muted": "#a99bc2",
+    "accent": "#c38fff",
+    "accent2": "#6cf0ff"
+  },
+  "scene": "depth-columns",
+  "kpis": [
+    {
+      "label": "Upstream maturity",
+      "value": "11802",
+      "note": "GitHub stars on the source project"
+    },
+    {
+      "label": "Open issue signals",
+      "value": "3",
+      "note": "Sampled open issues informing this derivative"
+    },
+    {
+      "label": "Open PR signals",
+      "value": "3",
+      "note": "Sampled pull requests informing likely improvements"
+    }
+  ],
+  "signals": [
+    {
+      "name": "Operator fit",
+      "status": "strong",
+      "detail": "Realtime ML systems need a control room for cache health, feature freshness, and failover readiness."
+    },
+    {
+      "name": "Source maturity",
+      "status": "strong",
+      "detail": "Garnet is a remote cache-store from Microsoft Research that offers strong performance (throughput and latency), scalability, storage, recovery, cluster sharding, key migration, and replication features. Garnet can work with existing Redis clients."
+    },
+    {
+      "name": "Delivery posture",
+      "status": "ready",
+      "detail": "FastAPI app, Docker, CI, and GitHub Pages landing page generated"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Source review",
+      "body": "This repo is based on a live upstream with current issue and pull request activity, not a stale example."
+    },
+    {
+      "title": "Meaningful workflow",
+      "body": "The interface is framed around a real operator and decision point rather than a generic model demo."
+    },
+    {
+      "title": "Production path",
+      "body": "Containerization, CI, smoke tests, and GitHub Pages support are included from the start."
+    }
+  ],
+  "pages_url": "https://r-behera.github.io/feature-cache-operations-hub/"
+}

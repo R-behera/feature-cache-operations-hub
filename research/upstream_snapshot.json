@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "description": "Garnet is a remote cache-store from Microsoft Research that offers strong performance (throughput and latency), scalability, storage, recovery, cluster sharding, key migration, and replication features. Garnet can work with existing Redis clients.",
+    "nameWithOwner": "microsoft/garnet",
+    "stargazerCount": 11802,
+    "updatedAt": "2026-04-22T19:52:19Z",
+    "url": "https://github.com/microsoft/garnet"
+  },
+  "issues": [
+    {
+      "number": 1696,
+      "title": "NullReferenceException during Auto Checkpoint when AOF is Disabled with AOF Size Limit Configured",
+      "url": "https://github.com/microsoft/garnet/issues/1696"
+    },
+    {
+      "number": 1668,
+      "title": "Support `info keyspace` command",
+      "url": "https://github.com/microsoft/garnet/issues/1668"
+    },
+    {
+      "number": 1626,
+      "title": "Feature Request: Support CLIENT REPLY OFF/ON/SKIP subcommands",
+      "url": "https://github.com/microsoft/garnet/issues/1626"
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 1726,
+      "title": "Sketch out quantization tasks and calls into DiskANN",
+      "url": "https://github.com/microsoft/garnet/pull/1726"
+    },
+    {
+      "number": 1725,
+      "title": "Eliminate synthetic RMW for RI.SET/RI.DEL AOF logging",
+      "url": "https://github.com/microsoft/garnet/pull/1725"
+    },
+    {
+      "number": 1723,
+      "title": "[dev] Wait for Vector Set replay in tests",
+      "url": "https://github.com/microsoft/garnet/pull/1723"
+    }
+  ]
+}
